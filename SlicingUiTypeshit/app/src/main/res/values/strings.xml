@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OVO UI</string>
+
+    <!-- Main Screen -->
+    <string name="ovo_cash">OVO Cash</string>
+    <string name="total_saldo">Total Saldo</string>
+    <string name="promo">Promo</string>
+    <string name="points_format">%s Points</string>
+
+    <!-- Balance -->
+    <string name="balance_format">Rp %s</string>
+    <string name="default_balance">26.162</string>
+    <string name="default_points">1.468</string>
+
+    <!-- Action Buttons -->
+    <string name="top_up">Top Up</string>
+    <string name="transfer">Transfer</string>
+    <string name="tarik_tunai">Tarik Tunai</string>
+    <string name="history">History</string>
+
+    <!-- Upgrade Banner -->
+    <string name="upgrade_title">Yuk, upgrade ke OVO Premier! Nikmati akses dan benefit lengkap dari OVO!</string>
+    <string name="upgrade_button">Upgrade</string>
+
+    <!-- Menu Categories -->
+    <string name="favorit">Favorit</string>
+    <string name="pilihan_lain">Pilihan Lain</string>
+    <string name="grab">Grab</string>
+    <string name="finansial">Finansial</string>
+
+    <!-- Menu Items -->
+    <string name="nabung_superbank">Nabung by\nSuperbank</string>
+    <string name="pinjaman">Pinjaman</string>
+    <string name="uang_elektronik">Uang\nElektronik</string>
+    <string name="angsuran_kredit">Angsuran\nKredit</string>
+    <string name="pulsa_paket_data">Pulsa/Paket\nData</string>
+    <string name="pln">PLN</string>
+    <string name="air_pdam">Air PDAM</string>
+    <string name="internet_tv_kabel">Internet &amp; TV\nKabel</string>
+
+    <!-- Labels -->
+    <string name="baru">BARU</string>
+
+    <!-- Toast Messages -->
+    <string name="top_up_clicked">Top Up clicked</string>
+    <string name="transfer_clicked">Transfer clicked</string>
+    <string name="tarik_tunai_clicked">Tarik Tunai clicked</string>
+    <string name="history_clicked">History clicked</string>
+    <string name="upgrade_clicked">Upgrade to OVO Premier</string>
+
+    <!-- Menu Toast Messages -->
+    <string name="nabung_clicked">Nabung by Superbank clicked</string>
+    <string name="pinjaman_clicked">Pinjaman clicked</string>
+    <string name="uang_elektronik_clicked">Uang Elektronik clicked</string>
+    <string name="angsuran_clicked">Angsuran Kredit clicked</string>
+    <string name="pulsa_clicked">Pulsa/Paket Data clicked</string>
+    <string name="pln_clicked">PLN clicked</string>
+    <string name="air_pdam_clicked">Air PDAM clicked</string>
+    <string name="internet_tv_clicked">Internet &amp; TV Kabel clicked</string>
+
+    <!-- Content Descriptions for Accessibility -->
+    <string name="cd_top_up_icon">Top Up Icon</string>
+    <string name="cd_transfer_icon">Transfer Icon</string>
+    <string name="cd_tarik_tunai_icon">Tarik Tunai Icon</string>
+    <string name="cd_history_icon">History Icon</string>
+    <string name="cd_promo_icon">Promo Icon</string>
+    <string name="cd_points_icon">Points Icon</string>
+    <string name="cd_upgrade_icon">Upgrade Icon</string>
+
+    <!-- Error Messages -->
+    <string name="error_network">Network error occurred</string>
+    <string name="error_general">Something went wrong</string>
+    <string name="error_balance_update">Failed to update balance</string>
+
+    <!-- Loading Messages -->
+    <string name="loading">Loading…</string>
+    <string name="loading_balance">Updating balance…</string>
+
+    <!-- Dialog Messages -->
+    <string name="confirm_logout">Are you sure you want to logout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+</resources>
